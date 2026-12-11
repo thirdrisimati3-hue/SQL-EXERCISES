@@ -1,2 +1,0 @@
-# SQL-EXERCISES
-Hand written 
